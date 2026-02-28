@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Green Land | Non Woven Bags Manufacturing & Marketing",
   description: "Non woven bags manufacturing and marketing company providing high-quality eco-friendly carry bags.",
+  icons: {
+    icon: "/logo2.png",
+  },
 };
 
 export default function RootLayout({
