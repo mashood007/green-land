@@ -3,8 +3,8 @@ import Image from 'next/image';
 
 export default function Hero() {
     return (
-        <section className="relative h-screen min-h-[700px] w-full bg-zinc-50 overflow-hidden">
-            <div className="container mx-auto h-full px-4 flex flex-col md:flex-row items-center gap-12 pt-20">
+        <section className="relative min-h-[800px] md:h-screen md:min-h-[700px] w-full bg-zinc-50 overflow-hidden">
+            <div className="container mx-auto h-full px-4 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 pt-24 md:pt-20 pb-12 md:pb-0">
                 <div className="flex-1 space-y-8 z-10 animate-fade-in-up">
                     <div className="inline-flex items-center space-x-2 bg-emerald-100/50 px-4 py-1.5 rounded-full text-emerald-800 text-sm font-medium">
                         <span className="relative flex h-2 w-2">
@@ -29,13 +29,13 @@ export default function Hero() {
                         </button>
                     </div>
                 </div>
-                <div className="flex-1 relative w-full h-full min-h-[400px] md:min-h-[600px] z-0">
+                <div className="flex-1 relative w-full h-[350px] md:h-full min-h-[350px] md:min-h-[600px] z-0 mt-8 md:mt-0">
                     <div className="absolute inset-0 bg-gradient-to-tr from-[#0D8106]/10 to-transparent rounded-[3rem] overflow-hidden rotate-3">
                         <Image
                             src="/hero.png"
                             alt="Sustainable non-woven bags"
                             fill
-                            className="object-cover -rotate-3 hover:scale-110 transition-transform duration-1000"
+                            className="object-cover -rotate-4 hover:scale-110 transition-transform duration-1000"
                             priority
                         />
                     </div>
